@@ -12,3 +12,9 @@
 
 > watershed
 >> OpneCV를 활용한 ojb 분리 기능
+
+> Mask-RCNN
+>> Faster-RCNN 확장하여 개발, 검출한 이미지에 Masking 작업을 진행하여 좀더 정밀하게 검출가능
+
+> 학습
+>> Raw-Image(한자책 스캔본)에서 한줄(세로줄)을 학습
