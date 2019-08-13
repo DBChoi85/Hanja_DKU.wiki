@@ -26,12 +26,12 @@ crop_ma = copy_mask[y1:y2, x1:x2,i].copy()
 이후 임의로 만든 def apply_mask_white(image, mask)에 crop한 두 영역을 인수로 넣어주면 된다.
 
 def apply_mask_white(image, mask):
+
     """Apply the given mask to the image.
     """
     ima = image
     for c in range(3):
         ima[:, :, c] = np.where(mask == 0, 255, ima[:, :, c])
-
     return ima
 
 위 메소드는 mask영역에서 0에 해당하는 부분을 이미지에서 흰배경으로 처리하고 아닌 부분은 이미지 그대로 받겠다는 메소드이다. mask는 false(=0)과 true(=1)로 이루어져있으며 mask rcnn을 거쳐 물체가 있는 부분은 1로 아닌 부분을 0으로 출력해준다.
