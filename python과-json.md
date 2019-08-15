@@ -6,7 +6,6 @@ JSON형식으로 저장하기
 --
 import json
  
-# 테스트용 Python Dictionary
 customer = {
     'id': 152352,
     'name': '강진수',
